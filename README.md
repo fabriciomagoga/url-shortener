@@ -1,4 +1,4 @@
-[magogaurl.vercel.app](https://magogaurl.vercel.app)
+[fabriciomagoga.com.br/url](https://fabriciomagoga.com.br/url)
 
 🔗 Encurtador de URL
 
